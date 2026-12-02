@@ -1,0 +1,58 @@
+Git & GitHub
+https://www.youtube.com/watch?v=Q6G-J54vgKc
+
+Python:
+https://www.youtube.com/watch?v=XKQaCF_Om8o
+https://www.youtube.com/watch?v=mlbe7Vxr7yA
+
+
+Data Structures:-
+https://www.youtube.com/watch?v=H-bJkwhOBDM
+
+Math:
+https://www.youtube.com/@Elgouhary-AI
+https://www.youtube.com/playlist?list=PLFD0EB975BA0CC1E0
+https://www.youtube.com/playlist?list=PL19E79A0638C8D449
+https://www.youtube.com/playlist?list=PL1328115D3D8A2566
+https://www.youtube.com/playlist?list=PLC58778F28211FA19
+
+EDA & SQL:
+https://www.youtube.com/watch?v=KeVlGtU8Zjs
+https://www.youtube.com/watch?v=kb-_GbpH3sQ
+
+Machine Learning:-
+https://www.youtube.com/@statquest/playlists
+https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599
+https://www.youtube.com/playlist?list=PLJM7jJIw2GC2V9qiQ-CVBOstrEqFFZX3e
+
+
+Deep Learning:-
+https://www.youtube.com/playlist?list=PLDubdfRsPMq4
+https://www.youtube.com/playlist?list=PLX2D7RnWrLv5iXh-s2yAFJnSyK9YI_Lq2
+https://www.youtube.com/playlist?list=PLX2D7RnWrLv5f13RK5XvjZ_BMDKBqWriD
+https://www.youtube.com/playlist?list=PLX2D7RnWrLv7qGcUl_MOpC74tH5f30mCC
+https://www.youtube.com/@dr.khaledmostafaelsayed7516/playlists
+
+Generative AI & LLMs
+https://www.youtube.com/playlist?list=PLTRDUPO2OmImsAONnZsnQD03yr3CG1wPA
+https://www.youtube.com/@bakrianoo/playlists
+https://www.youtube.com/playlist?list=PLTRDUPO2OmImCOJtCiHS4kLTBYvvn_t3F
+https://www.youtube.com/playlist?list=PLJM7jJIw2GC1mDtn42OHHeGflEJ6I3fLx
+https://www.youtube.com/playlist?list=PLTRDUPO2OmImpgkZL32yXyeex1v92avIT
+
+Cloud:-
+https://www.youtube.com/@MoeIntelligence-cloud/playlists
+https://www.youtube.com/watch?v=rCx4SCd4N-s&pp=ygUMZnJlZWNvZGVjYW1w
+https://www.youtube.com/playlist?list=PLPBnj6azlABZFNK142j9BfnGze1mPZ7V0
+
+Docker:-
+https://www.youtube.com/watch?v=PrusdhS2lmo
+
+
+Deployment & APIs & Distributed
+https://www.youtube.com/@MahmoudAhmed6/playlists
+
+Good Channels:-
+https://www.youtube.com/@krishnaik06/playlists
+https://www.youtube.com/@freecodecamp
+https://www.youtube.com/@ahmedyousry609/playlists
